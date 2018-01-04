@@ -1,0 +1,5 @@
+Ordenanza Nº3987/2017
+Ordenanza Nº 3987/2017
+Rivadavia, 17/08/2017
+ORDENANZA
+ORDENANZA Nº 3.987/2017
