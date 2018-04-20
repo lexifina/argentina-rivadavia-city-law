@@ -1,0 +1,1 @@
+ARTICULO 2º.- Es HECHO IMPONIBLE, todo acto, operación o situación de la vida económica de los que esta Ordenanza Fiscal u Ordenanzas Especiales hagan depender el nacimiento de la obligación tributaria.-

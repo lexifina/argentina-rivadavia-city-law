@@ -1,0 +1,1 @@
+ARTICULO 280º.- HECHO IMPONIBLE. Por la comercialización de artículos o productos institucionales, promovidos por la Municipalidad de Rivadavia se abonarán los importes que determine la Ordenanza Impositiva. Igual criterio se adoptará para el producido de los Talleres Protegidos de las Localidades de Fortín Olavarría y González Moreno.-

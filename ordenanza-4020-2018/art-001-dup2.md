@@ -1,0 +1,1 @@
+ARTICULO 1º.- Las obligaciones fiscales que establezca la Municipalidad de Rivadavia, de acuerdo con las prescripciones del Decreto Ley N° 6.769/58 y sus modificatorias, se regirán por las disposiciones de esta Ordenanza Fiscal o por las correspondientes Ordenanzas Especiales que se sancionen.-
