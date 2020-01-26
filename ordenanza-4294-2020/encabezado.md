@@ -1,0 +1,12 @@
+Ordenanza Nº4294/2020
+Ordenanza Nº 4294/2020
+Rivadavia, 16/01/2020
+VISTO:
+Que el día 24 de Enero del cte. año el periodista LEANDRO VESCO, realizara la presentación del Libro “Desconocida Buenos Aires – Historias de Frontera”, organizada por Municipalidad de Rivadavia y Honorable Concejo Deliberante de Rivadavia;
+Y CONSIDERANDO:
+Que el periodista Leandro Vesco nació en Paraná, Entre Ríos. Es uno de los periodistas más destacados del diario La Nación. Fundó y preside la ONG Proyecto Pulpería, que trabaja en la recuperación de los pequeños pueblos. Escribió cuatro novelas y las publicó en forma independiente, presentándolas en varios países de América del Sur, en viajes que lo llevaron a transitar desde Ushuaia hasta Colombia. Siempre tuvo inclinación por la pintura y las letras, a las que prefirió. Estudió Bellas Artes y Comunicación Social en Rosario. Desde joven colaboró en medios gráficos, como El Litoral, de Santa Fe, y ha trabajado en El Federal y Sur Capitalino. Como periodista ha recorrido durante más de una década cientos de pueblos, parajes y pulperías de la provincia de Buenos Aires y de toda la Argentina;
+Que lo caracteriza el entusiasmo, la creatividad, el espíritu aventurero, la capacidad de asombro, la escucha comprometida y el buen paladar: todos estos elementos se combinan en la voz, que da ese estilo particular, relatando las historias menos conocidas pero no menos relevantes de la provincia de Buenos Aires;
+Que particularmente dentro de sus recorridos a los Bodegones de la Provincia, visito en nuestra ciudad el Bodegón rutero Chicote, describiéndolo como uno de los bodegones más venerados por camioneros y viajeros que buscan verdadera comida criolla, "abundante y sustanciosa", como asi también el Complejo Ecológico de América, único en la llanura bonaerense donde se recrean los ambientes naturales de diferentes especies y el JIRIM Nº 5 emplazado en la Colonia El Balde de nuestro distrito valorizando el trabajo y vocación de los docentes que cada día sostienen la educación pública argentina;
+Que los Rivadavienses nos debemos sentir orgullosos de que nuestra Patria Chica, este reflejada en este Libro, porque en esta publicación se testimonia nuestras raíces, nuestra cultura, nuestro folcklore y nuestro esfuerzo en seguir convirtiendo a nuestro Distrito en referente de modernidad, de tecnología y de adaptación al cambio manteniendo y respetando nuestra idiosincrasia, cultura y tradición;
+EL HONORABLE CONCEJO DELIBERANTE DE RIVADAVIA EN USO DE SUS FACULTADES SANCIONA LA SIGUIENTE:
+ORDENANZA
