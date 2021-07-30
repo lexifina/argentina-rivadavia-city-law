@@ -1,0 +1,14 @@
+Ordenanza Nº4442/2021
+Ordenanza Nº 4442/2021
+Rivadavia, 01/07/2021
+VISTO:
+La necesidad de fomentar el desarrollo y la integración de los sectores que debido a sus ingresos se encuentran excluidos de los servicios de financiamiento tradicional, a través de una política de gobierno con visión social que apoya el desarrollo local sostenible e integral de nuestra comunidad;
+Y CONSIDERANDO:
+Que, el Estado Municipal debe intervenir en el desarrollo de nuevas políticas que permitan la inserción de los vecinos que se encuentran excluidos del sistema financiero tradicional como protagonistas activos de la economía local, incorporando la financiación como derecho humano y sustento de la creatividad potencial de aquellas personas;
+Que, el Programa Municipal “BANCO DE FOMENTO PARA EL DESARROLLO HUMANO”, es una herramienta innovadora que se suma a esta gestión, como un programa ideado para que todos los vecinos de Rivadavia, tengan la posibilidad de llevar adelante diferentes emprendimientos personales, adquirir bienes esenciales, así como afrontar problemáticas específicas que se les presenten en su vida diaria;
+Que dicho Programa tiene por objeto fomentar la actividad productiva y/o brindar asistencia mediante el otorgamiento de microcréditos. En particular, serán destinados a la asistencia de múltiples situaciones particulares, permitiendo tanto el desarrollo y mejoramiento de las condiciones del hábitat, la vivienda y la infraestructura de servicios básicos de los hogares de los vecinos de nuestro distrito, como así también la creación o ampliación de proyectos productivos a desarrollarse en el Partido de Rivadavia;
+Que, este programa consistirá en la posibilidad de acceso al financiamiento para la adquisición de bienes de primera necesidad, materiales para mejoras de sus hogares, así como bienes y herramientas para emprendimientos productivos que les permitan mejorar su calidad de vida e independencia económica, a corto plazo y con tasas bajas, con el objetivo de incentivar el desarrollo social y económico de nuestros vecinos, con la intención de que puedan desarrollar sus propios proyectos, crecer económicamente con dignidad, y en consecuencia mejorar su calidad de vida;
+Que, además de lo expuesto este programa es una herramienta de gestión orientada a fortalecer los mercados locales de nuestro Distrito, incentivando el consumo interno a través de un sistema de pre compras, fortaleciendo así la economía local;
+Que, en razón de todo lo expuesto, en el marco de las facultades legalmente atribuidas por el art. 25 de la Ley Orgánica de las Municipalidades, corresponde la intervención del Honorable Concejo Deliberante para reglamentar lo atinente con las actividades de fomento como las previstas por el presente programa;
+EL HONORABLE CONCEJO DELIBERANTE DE RIVADAVIA EN USO DE SUS FACULTADES SANCIONA LA SIGUIENTE
+ORDENANZA
