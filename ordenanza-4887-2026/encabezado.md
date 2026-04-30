@@ -1,0 +1,5 @@
+Ordenanza Nº4887/2026
+Ordenanza Nº 4887/2026
+Rivadavia, 13/01/2026
+ORDENANZA
+ORDENANZA N°4887 /2026
