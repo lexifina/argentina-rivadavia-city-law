@@ -1,0 +1,11 @@
+{
+  "path": "ar-b-rivadavia",
+  "code": "AR-B-RIVADAVIA",
+  "name": "Rivadavia",
+  "level": "municipality",
+  "parent": "ar-b",
+  "repo": "https://github.com/lexifina/argentina-rivadavia-city-law",
+  "build": "built: municipal ordinances (202 ordinances, 202 versions) from https://sibom.slyt.gba.gob.ar/cities/104",
+  "language": "es",
+  "sources": 1
+}
