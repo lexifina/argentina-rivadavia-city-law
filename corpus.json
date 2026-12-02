@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/rivadavia/acts",
+ "path": "argentina/buenos-aires/rivadavia/acts",
+ "acts": 202,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Rivadavia (SIBOM)",
+ "name": "Rivadavia",
+ "code": "AR-B-RIVADAVIA",
+ "language": "es",
+ "coverage": "202 acts, 202 dated versions from 2017-07-30 to 2026-08-02; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-07-30",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Rivadavia (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
